@@ -1,0 +1,2822 @@
+[
+  {
+    "word": "Âb",
+    "ottoman": "آب",
+    "meaning": "Su.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "aab",
+    "example": "Âb-ı hayat içen, ömrü boyunca tazeliğini yitirmezmiş."
+  },
+  {
+    "word": "Âbâd",
+    "ottoman": "آباد",
+    "meaning": "Bayındır, mamur; gelişmiş ve imar edilmiş yer.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "aabaad",
+    "example": "Fethedilen şehir kısa sürede yeniden âbâd oldu."
+  },
+  {
+    "word": "Âbide",
+    "ottoman": "آبده",
+    "meaning": "Anıt; önemli bir olayı veya kişiyi hatırlatmak için yapılan eser.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "aabide",
+    "example": "Anıtkabir, Cumhuriyet'in en büyük âbidesidir."
+  },
+  {
+    "word": "Âdâb",
+    "ottoman": "آداب",
+    "meaning": "Görgü kuralları, usuller ve davranış incelikleri.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "aadaab",
+    "example": "Meclise girerken âdâba uygun davranmak gerekirdi."
+  },
+  {
+    "word": "Âdet",
+    "ottoman": "عادت",
+    "meaning": "Alışkanlık, gelenek veya toplum içinde yerleşmiş davranış.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "aadet",
+    "example": "Düğünde gelinin eline kına yakmak eski bir âdettir."
+  },
+  {
+    "word": "Âfâk",
+    "ottoman": "آفاق",
+    "meaning": "Ufuklar; dünyanın uzak ve geniş çevresi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "aafaak",
+    "example": "Gemi, âfâkta görünen bir nokta hâline geldi."
+  },
+  {
+    "word": "Âhenk",
+    "ottoman": "آهنگ",
+    "meaning": "Uyum, düzen; ses ve renklerin birbirini tamamlaması.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "aahenk",
+    "example": "Şairin dizelerindeki âhenk herkesi büyüledi."
+  },
+  {
+    "word": "Âkıbet",
+    "ottoman": "عاقبت",
+    "meaning": "Son, sonuç; bir işin sonunda ortaya çıkan durum.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "aakıbet",
+    "example": "Tembelliğin âkıbeti pişmanlıktır."
+  },
+  {
+    "word": "Âlim",
+    "ottoman": "عالم",
+    "meaning": "Bilen, bilgili; özellikle dinî ve ilmî konularda uzman kişi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "aalim",
+    "example": "Köyün âlimi, gençlere hem ilim hem edep öğretirdi."
+  },
+  {
+    "word": "Âlî",
+    "ottoman": "عالي",
+    "meaning": "Yüce, yüksek, üstün.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "aalî",
+    "example": "Padişah, âlî bir divan kurulmasını emretti."
+  },
+  {
+    "word": "Âsâr",
+    "ottoman": "آثار",
+    "meaning": "Eserler, izler; geçmişten kalan yapıtlar veya kalıntılar.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "aasaar",
+    "example": "Müze, tarihî âsârı yüzyıllarca korudu."
+  },
+  {
+    "word": "Âşina",
+    "ottoman": "آشنا",
+    "meaning": "Tanıdık, bildik; bir konuya yabancı olmayan.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "aaşina",
+    "example": "Bu sokaklara âşina biri bizi doğru yere götürür."
+  },
+  {
+    "word": "Âyan",
+    "ottoman": "اعيان",
+    "meaning": "İleri gelenler, seçkin kimseler; Osmanlı taşrasında nüfuz sahibi kişiler.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "aayan",
+    "example": "Âyan toplantısına şehrin ileri gelenleri katıldı."
+  },
+  {
+    "word": "Bâb",
+    "ottoman": "باب",
+    "meaning": "Kapı; bölüm veya konu başlığı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "baab",
+    "example": "Kitabın ikinci bâbında savaş anlatılır."
+  },
+  {
+    "word": "Bâde",
+    "ottoman": "باده",
+    "meaning": "Şarap; klasik şiirde çoğu zaman aşk ve coşkunluk simgesi.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "baade",
+    "example": "Şair, bâde dolu kadehi sevgiliye uzattı."
+  },
+  {
+    "word": "Bâki",
+    "ottoman": "باقي",
+    "meaning": "Kalıcı, sürekli; geriye kalan.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "baaki",
+    "example": "Dünya fânidir, bâki olan güzel isimdir."
+  },
+  {
+    "word": "Berceste",
+    "ottoman": "برجسته",
+    "meaning": "Güzel söylenmiş, seçkin, akılda kalan (özellikle beyit veya mısra).",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "berceste",
+    "example": "Bu beyit, divanın en berceste dizelerinden biridir."
+  },
+  {
+    "word": "Beyhude",
+    "ottoman": "بيهودە",
+    "meaning": "Boşuna, sonuçsuz, yararsız.",
+    "origin": "Farsça",
+    "type": "Zarf / sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "beyhude",
+    "example": "Beyhude yere bekledik, kimse gelmedi."
+  },
+  {
+    "word": "Cemiyet",
+    "ottoman": "جمعيت",
+    "meaning": "Topluluk, dernek; insanların bir araya gelmesiyle oluşan birlik.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "cemiyet",
+    "example": "Cemiyet, her yıl dayanışma gecesi düzenler."
+  },
+  {
+    "word": "Cevher",
+    "ottoman": "جوهر",
+    "meaning": "Öz, maya; değerli taş veya maden.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "cevher",
+    "example": "Gerçek cevher, sabırla işlenen taşta saklıdır."
+  },
+  {
+    "word": "Cihan",
+    "ottoman": "جهان",
+    "meaning": "Dünya, evren; bütün âlem.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "cihan",
+    "example": "Cihan devleti olmak ince bir siyaset ister."
+  },
+  {
+    "word": "Çerağ",
+    "ottoman": "چراغ",
+    "meaning": "Lamba, kandil; ışık kaynağı.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "çeraağ",
+    "example": "Gece boyunca odada bir çerağ yandı."
+  },
+  {
+    "word": "Dergâh",
+    "ottoman": "درگاه",
+    "meaning": "Kapı, eşik; tarikat mensuplarının toplandığı tekke.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "dergaah",
+    "example": "Dervişler, sabah dergâhın bahçesinde toplandı."
+  },
+  {
+    "word": "Derûn",
+    "ottoman": "درون",
+    "meaning": "İç, iç taraf; gönül ve kalbin derinliği.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "derun",
+    "example": "Derûnunda bir hüzün taşıyordu."
+  },
+  {
+    "word": "Devlet",
+    "ottoman": "دولت",
+    "meaning": "Ülke ve yönetim teşkilatı; iktidar, saadet veya talih anlamlarında da kullanılır.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "devlet",
+    "example": "Devlet, vatandaşının hakkını gözetmelidir."
+  },
+  {
+    "word": "Dîvân",
+    "ottoman": "ديوان",
+    "meaning": "Şairlerin şiirlerini topladığı eser; kurul veya devlet dairesi.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "divaan",
+    "example": "Şair, dîvânını ölümünden sonra bir dostu bastırdı."
+  },
+  {
+    "word": "Edeb",
+    "ottoman": "ادب",
+    "meaning": "İncelik, terbiye, güzel davranış ve söz kurallarına uyma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "edeb",
+    "example": "Edebi olmayanın ilmi de eksik kalır."
+  },
+  {
+    "word": "Efkâr",
+    "ottoman": "افكار",
+    "meaning": "Düşünceler, fikirler; kaygı ve tasalar.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "efkaar",
+    "example": "Haberi duyunca efkârlandı, bir köşeye çekildi."
+  },
+  {
+    "word": "Efsun",
+    "ottoman": "افسون",
+    "meaning": "Büyü, sihir; mecazen etkileyici ve büyüleyici özellik.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "efsun",
+    "example": "Gözlerindeki efsun onu esir aldı."
+  },
+  {
+    "word": "Elzem",
+    "ottoman": "الزم",
+    "meaning": "Çok gerekli, zorunlu.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "elzem",
+    "example": "Bu iş için sabır elzemdir."
+  },
+  {
+    "word": "Encümen",
+    "ottoman": "انجمن",
+    "meaning": "Kurul, komisyon; belirli bir işi görüşmek için oluşturulan topluluk.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "encümen",
+    "example": "Encümen, mahalle meselesini görüşmek için toplandı."
+  },
+  {
+    "word": "Fasl",
+    "ottoman": "فصل",
+    "meaning": "Bölüm, kısım; mevsim veya iki şey arasındaki ayrım.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "fasıl",
+    "example": "Konser, ikinci faslın ardından ara verdi."
+  },
+  {
+    "word": "Feyz",
+    "ottoman": "فيض",
+    "meaning": "Bolluk, bereket; bilgi ve maneviyat bakımından verimlilik.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "feyz",
+    "example": "Bu hocadan feyz almak için yıllarca çalıştı."
+  },
+  {
+    "word": "Firak",
+    "ottoman": "فراق",
+    "meaning": "Ayrılık, ayrı düşme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "firaak",
+    "example": "Firak acısı, sevgiliyi şiire sürükledi."
+  },
+  {
+    "word": "Güzide",
+    "ottoman": "گزيده",
+    "meaning": "Seçilmiş, seçkin; değerli ve beğenilmiş.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "güzide",
+    "example": "Güzide eserler, kitaplığın baş köşesindeydi."
+  },
+  {
+    "word": "Hâl",
+    "ottoman": "حال",
+    "meaning": "Durum, vaziyet; içinde bulunulan zaman veya ruh durumu.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "haal",
+    "example": "Hâl hatır sorduktan sonra konuya girdik."
+  },
+  {
+    "word": "Hâletiruhiye",
+    "ottoman": "حالت روحيه",
+    "meaning": "Ruh hâli, kişinin o andaki psikolojik durumu.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "haaletiruhiye",
+    "example": "Hâletiruhiyesi iyi değilken karar vermemeli."
+  },
+  {
+    "word": "Hâne",
+    "ottoman": "خانه",
+    "meaning": "Ev, oda; bazı birleşik kelimelerde yer veya bölüm.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "haane",
+    "example": "Hânesine misafir gelince sofra kuruldu."
+  },
+  {
+    "word": "Hâtıra",
+    "ottoman": "خاطره",
+    "meaning": "Anı; geçmişte yaşanmış ve hatırda kalan olay.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "haatıra",
+    "example": "Bu fotoğraf bana eski bir hâtırayı getirdi."
+  },
+  {
+    "word": "Hicran",
+    "ottoman": "هجران",
+    "meaning": "Ayrılığın verdiği derin üzüntü ve özlem.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "hicran",
+    "example": "Hicran türküsünü duyunca gözleri doldu."
+  },
+  {
+    "word": "Hikmet",
+    "ottoman": "حكمت",
+    "meaning": "Bilgelik, derin anlam; olayların veya varlığın ardındaki ilahî sır.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "hikmet",
+    "example": "Başına gelenlerin bir hikmeti vardır."
+  },
+  {
+    "word": "Hürriyet",
+    "ottoman": "حريت",
+    "meaning": "Özgürlük; kişinin baskı altında olmadan karar verebilmesi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "hürriyet",
+    "example": "Hürriyet, insanın en büyük değeridir."
+  },
+  {
+    "word": "İbret",
+    "ottoman": "عبرت",
+    "meaning": "Bir olaydan çıkarılan ders; uyarıcı örnek.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "ibret",
+    "example": "Bu olaydan ibret alalım."
+  },
+  {
+    "word": "İhtimam",
+    "ottoman": "اهتمام",
+    "meaning": "Özen gösterme, dikkat ve itina.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "ihtimaam",
+    "example": "Misafirlere büyük ihtimam gösterildi."
+  },
+  {
+    "word": "İhtişam",
+    "ottoman": "احتشام",
+    "meaning": "Görkem, gösteriş ve büyük ihtişam.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "ihtişaam",
+    "example": "Sarayın ihtişamı gelenleri hayran bıraktı."
+  },
+  {
+    "word": "İkbal",
+    "ottoman": "اقبال",
+    "meaning": "Talih açıklığı, yükselme ve başarı; geleceğe dönük parlak durum.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "ikbaal",
+    "example": "İkbal kapıları çalışana açılır."
+  },
+  {
+    "word": "İlim",
+    "ottoman": "علم",
+    "meaning": "Bilgi; öğrenme ve araştırmaya dayalı birikim.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "ilim",
+    "example": "İlim, cahilliğe karşı en güçlü silahtır."
+  },
+  {
+    "word": "İrfan",
+    "ottoman": "عرفان",
+    "meaning": "Bilme, anlama ve kavrama; kültür ve derin bilgi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "irfaan",
+    "example": "İrfan sahibi biri, bilgisini nezaketle taşır."
+  },
+  {
+    "word": "İstikbal",
+    "ottoman": "استقبال",
+    "meaning": "Gelecek; ileride yaşanacak zaman.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "istikbaal",
+    "example": "İstikbal gençlerin ellerindedir."
+  },
+  {
+    "word": "Kâinat",
+    "ottoman": "كائنات",
+    "meaning": "Evren, var olanların bütünü.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "kaainaat",
+    "example": "Kâinatın sırrı düşündürmeye devam eder."
+  },
+  {
+    "word": "Kâmil",
+    "ottoman": "كامل",
+    "meaning": "Olgun, eksiksiz, yetkin.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "kaamil",
+    "example": "Kâmil insan, öfkesine hâkim olandır."
+  },
+  {
+    "word": "Kaside",
+    "ottoman": "قصيده",
+    "meaning": "Genellikle din veya devlet büyüklerini övmek amacıyla yazılan divan şiiri nazım biçimi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "kaside",
+    "example": "Şair, padişaha bir kaside sundu."
+  },
+  {
+    "word": "Kıymet",
+    "ottoman": "قيمت",
+    "meaning": "Değer, paha; önem.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "kıymet",
+    "example": "Dostluğun kıymetini kaybedince anlarsın."
+  },
+  {
+    "word": "Lâhika",
+    "ottoman": "لاحقه",
+    "meaning": "Ek, ilave; bir yazının sonuna eklenen bölüm.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "laahika",
+    "example": "Kanuna bir lâhika eklendi."
+  },
+  {
+    "word": "Latif",
+    "ottoman": "لطيف",
+    "meaning": "Hoş, güzel, ince ve nazik.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "latif",
+    "example": "Latif bir sesle selam verdi."
+  },
+  {
+    "word": "Lisan",
+    "ottoman": "لسان",
+    "meaning": "Dil; konuşma ve iletişim aracı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "lisaan",
+    "example": "Bir lisan, bir millet demektir."
+  },
+  {
+    "word": "Maarif",
+    "ottoman": "معارف",
+    "meaning": "Eğitim ve öğretim işleri; bilgi ve kültür alanı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "maaarif",
+    "example": "Maarif Nezareti okullarla ilgilenirdi."
+  },
+  {
+    "word": "Mahiyet",
+    "ottoman": "ماهیت",
+    "meaning": "Bir şeyin özü, niteliği ve ne olduğu.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mahiyet",
+    "example": "Meselenin mahiyetini anlamadan karar vermeyelim."
+  },
+  {
+    "word": "Mecmua",
+    "ottoman": "مجموعه",
+    "meaning": "Dergi; çeşitli yazı veya eserlerin bir araya getirildiği derleme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "mecmua",
+    "example": "Bu mecmuada eski şiirler toplanmıştı."
+  },
+  {
+    "word": "Medeniyet",
+    "ottoman": "مدنيت",
+    "meaning": "Uygarlık; toplumların bilim, sanat, kurum ve yaşam alanlarında ulaştığı gelişmişlik.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "medeniyet",
+    "example": "Medeniyet, nezaketle başlar."
+  },
+  {
+    "word": "Meşveret",
+    "ottoman": "مشورت",
+    "meaning": "Danışma, görüş alışverişinde bulunma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "meşveret",
+    "example": "Karar vermeden önce meşveret edildi."
+  },
+  {
+    "word": "Mihenk",
+    "ottoman": "محك",
+    "meaning": "Altının ayarını ölçmeye yarayan taş; mecazen bir şeyin değerini sınayan ölçüt.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mihenk",
+    "example": "Zor günler, dostluğun mihenk taşıdır."
+  },
+  {
+    "word": "Müellif",
+    "ottoman": "مؤلف",
+    "meaning": "Yazar; kitap veya eser meydana getiren kişi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "müellif",
+    "example": "Eserin müellifi yıllarca bu şehirde yaşadı."
+  },
+  {
+    "word": "Müessese",
+    "ottoman": "مؤسسه",
+    "meaning": "Kurum, kuruluş.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "müessese",
+    "example": "Bu müessese yüz yıldır hizmet veriyor."
+  },
+  {
+    "word": "Mütemadiyen",
+    "ottoman": "متمادياً",
+    "meaning": "Sürekli olarak, durmadan.",
+    "origin": "Arapça",
+    "type": "Zarf",
+    "category": "Günlük hayat",
+    "pronunciation": "mütemadiyen",
+    "example": "Mütemadiyen çalıştı ama yorulmadı."
+  },
+  {
+    "word": "Müşahede",
+    "ottoman": "مشاهده",
+    "meaning": "Gözlem; dikkatle bakıp inceleme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "müşaahede",
+    "example": "Müşahedelerini defterine titizlikle yazdı."
+  },
+  {
+    "word": "Nâdir",
+    "ottoman": "نادر",
+    "meaning": "Az bulunan, seyrek, ender.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "naadir",
+    "example": "Böyle nâdir bir kitabı bulmak kolay değil."
+  },
+  {
+    "word": "Nazar",
+    "ottoman": "نظر",
+    "meaning": "Bakış, görüş; düşünce ve değerlendirme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "nazar",
+    "example": "Bu mesele, nazarımda çok önemlidir."
+  },
+  {
+    "word": "Nihayet",
+    "ottoman": "نهايت",
+    "meaning": "Son, bitim; en sonunda.",
+    "origin": "Arapça",
+    "type": "İsim / zarf",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "nihayet",
+    "example": "Nihayet uzun bekleyişimiz sona erdi."
+  },
+  {
+    "word": "Nüsha",
+    "ottoman": "نسخه",
+    "meaning": "Kopya, örnek; el yazması veya basılı kitap.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "nüsha",
+    "example": "Kitabın tek nüshası kütüphanede saklanıyor."
+  },
+  {
+    "word": "Rikkat",
+    "ottoman": "رقت",
+    "meaning": "İncelik, yumuşaklık; duygulanma ve hassasiyet.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "rikkat",
+    "example": "Hikâyeyi dinlerken gözlerinde rikkat belirdi."
+  },
+  {
+    "word": "Sahife",
+    "ottoman": "صحيفه",
+    "meaning": "Sayfa; yazılı yaprak veya gazete.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "sahife",
+    "example": "Defterin ilk sahifesine adını yazdı."
+  },
+  {
+    "word": "Sükût",
+    "ottoman": "سكوت",
+    "meaning": "Susma, sessizlik.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "sükût",
+    "example": "Sükût, bazen en güzel cevaptır."
+  },
+  {
+    "word": "Şecere",
+    "ottoman": "شجره",
+    "meaning": "Soy ağacı; bir ailenin veya kişinin nesep çizelgesi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "şecere",
+    "example": "Ailenin şeceresi dedelerine kadar uzanıyor."
+  },
+  {
+    "word": "Şifahen",
+    "ottoman": "شفاهاً",
+    "meaning": "Sözlü olarak, ağızdan; yazılı olmadan.",
+    "origin": "Arapça",
+    "type": "Zarf",
+    "category": "Günlük hayat",
+    "pronunciation": "şifaahen",
+    "example": "Haber şifahen ulaştırıldı."
+  },
+  {
+    "word": "Şükran",
+    "ottoman": "شكران",
+    "meaning": "Teşekkür ve minnet duygusu.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "şükraan",
+    "example": "Şükran duygusuyla ona teşekkür etti."
+  },
+  {
+    "word": "Tahayyül",
+    "ottoman": "تخيل",
+    "meaning": "Zihinde canlandırma, hayal etme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "tahayyül",
+    "example": "Bu manzara tahayyülümün çok ötesindeydi."
+  },
+  {
+    "word": "Tahrir",
+    "ottoman": "تحرير",
+    "meaning": "Yazma, kaleme alma; metin oluşturma veya düzenleme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "tahrir",
+    "example": "Mektubun tahriri uzun sürdü."
+  },
+  {
+    "word": "Tasavvur",
+    "ottoman": "تصور",
+    "meaning": "Zihinde şekillendirme, düşüncede canlandırma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "tasavvur",
+    "example": "Böyle bir sonu hiç tasavvur etmemiştim."
+  },
+  {
+    "word": "Tefekkür",
+    "ottoman": "تفكر",
+    "meaning": "Derin düşünme, düşünceye dalma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "tefekkür",
+    "example": "Akşam sessizce tefekkür etti."
+  },
+  {
+    "word": "Teşekkül",
+    "ottoman": "تشكل",
+    "meaning": "Oluşma, biçimlenme; bir yapının meydana gelmesi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "teşekkül",
+    "example": "Yeni bir komisyon teşekkül etti."
+  },
+  {
+    "word": "Tezyin",
+    "ottoman": "تزيين",
+    "meaning": "Süsleme, bezeme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "tezyin",
+    "example": "Camii duvarları çinilerle tezyin edilmişti."
+  },
+  {
+    "word": "Ülfet",
+    "ottoman": "الفت",
+    "meaning": "Yakınlık, dostluk ve alışkanlık derecesinde samimiyet.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "ülfet",
+    "example": "İki komşu arasında zamanla ülfet doğdu."
+  },
+  {
+    "word": "Vakar",
+    "ottoman": "وقار",
+    "meaning": "Ağırbaşlılık, olgun ve saygın davranış.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "vakaar",
+    "example": "Vakarlı duruşuyla herkesin saygısını kazandı."
+  },
+  {
+    "word": "Vesika",
+    "ottoman": "وثيقه",
+    "meaning": "Belge, resmî evrak; kanıt niteliğindeki yazı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "vesika",
+    "example": "Başvuru için vesikaları getirmelisiniz."
+  },
+  {
+    "word": "Yadigâr",
+    "ottoman": "يادگار",
+    "meaning": "Hatıra olarak saklanan şey; geçmişten kalan değerli eser.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "yadigaar",
+    "example": "Bu saat, dedemden kalan bir yadigârdır."
+  },
+  {
+    "word": "Zarafet",
+    "ottoman": "ظرافت",
+    "meaning": "İncelik, kibarlık, hoşluk.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "zaraafet",
+    "example": "Zarafeti hâl ve hareketlerinden belliydi."
+  },
+  {
+    "word": "Ziya",
+    "ottoman": "ضياء",
+    "meaning": "Işık, aydınlık.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "ziya",
+    "example": "Pencereden odaya ziya doldu."
+  },
+  {
+    "word": "Âlem",
+    "ottoman": "عالم",
+    "meaning": "Dünya, evren; belirli bir çevre veya topluluk.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "aalem",
+    "example": "Bahar gelince âlem yeniden canlandı."
+  },
+  {
+    "word": "Âşikâr",
+    "ottoman": "آشكار",
+    "meaning": "Açık, belli, gizli olmayan.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "aaşikaar",
+    "example": "Yalanı âşikâr oldu."
+  },
+  {
+    "word": "Âti",
+    "ottoman": "آتی",
+    "meaning": "Gelecek, ilerideki zaman.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "aati",
+    "example": "Âti için sağlam bir plan yapmalıyız."
+  },
+  {
+    "word": "Bâlâ",
+    "ottoman": "بالا",
+    "meaning": "Yukarı, yüksek; yüce.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "baalaa",
+    "example": "Bâlâ bir sesle ezan okundu."
+  },
+  {
+    "word": "Bîçare",
+    "ottoman": "بیچاره",
+    "meaning": "Çaresiz, zavallı, elinden bir şey gelmeyen.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "biçare",
+    "example": "Bîçare adam, ne yapacağını bilemedi."
+  },
+  {
+    "word": "Bîgâne",
+    "ottoman": "بیگانه",
+    "meaning": "Yabancı; ilgisiz ve uzak duran.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "bigaane",
+    "example": "Kalabalık içinde kendini bîgâne hissetti."
+  },
+  {
+    "word": "Bînamaz",
+    "ottoman": "بی نماز",
+    "meaning": "Namaz kılmayan; tarihî metinlerde dinî bağlamda kullanılan ifade.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Devlet ve toplum",
+    "pronunciation": "binamaaz",
+    "example": "Eski bir metinde bînamaz kelimesi kınama için geçer."
+  },
+  {
+    "word": "Bîtab",
+    "ottoman": "بی‌تاب",
+    "meaning": "Dayanamayacak kadar yorgun veya sabırsız; güçsüz.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "bitaab",
+    "example": "Bîtab düştü, bir yere oturmak zorunda kaldı."
+  },
+  {
+    "word": "Bîvefa",
+    "ottoman": "بی‌وفا",
+    "meaning": "Vefasız, sözünde durmayan.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "bivefa",
+    "example": "Bîvefa dost, zor günde kaybolur."
+  },
+  {
+    "word": "Câmi",
+    "ottoman": "جامع",
+    "meaning": "Toplayan, kapsayan; Müslümanların ibadet ettiği yapı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "caami",
+    "example": "Câmi bir kitap, bütün konuları kapsar."
+  },
+  {
+    "word": "Cânân",
+    "ottoman": "جانان",
+    "meaning": "Sevgili, gönül verilen kişi.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "canaan",
+    "example": "Cânân, şairin gönlünde hep yaşadı."
+  },
+  {
+    "word": "Cihân",
+    "ottoman": "جهان",
+    "meaning": "Dünya, âlem, evren.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "cihaan",
+    "example": "Cihân kadar geniş bir hayali vardı."
+  },
+  {
+    "word": "Cilve",
+    "ottoman": "جلوه",
+    "meaning": "Nazlı ve çekici davranış; görünüş, beliriş.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "cilve",
+    "example": "Gözlerinin cilvesi herkesi etkiledi."
+  },
+  {
+    "word": "Çeşm",
+    "ottoman": "چشم",
+    "meaning": "Göz; bakış.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "çeşm",
+    "example": "Şair, sevgilinin çeşmini ceylana benzetti."
+  },
+  {
+    "word": "Çeşme",
+    "ottoman": "چشمه",
+    "meaning": "Su kaynağı; suyun aktığı kamusal yapı.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "çeşme",
+    "example": "Köy çeşmesinde buz gibi su akardı."
+  },
+  {
+    "word": "Dâhil",
+    "ottoman": "داخل",
+    "meaning": "İçeride bulunan; bir şeyin kapsamına giren.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "daahil",
+    "example": "Fiyata kahvaltı da dâhildir."
+  },
+  {
+    "word": "Dâim",
+    "ottoman": "دائم",
+    "meaning": "Sürekli, devamlı, kalıcı.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "daaim",
+    "example": "Dâim bir sevgi, en kıymetli hazinedir."
+  },
+  {
+    "word": "Dâire",
+    "ottoman": "دائره",
+    "meaning": "Çember; kurum, büro veya belirli görev alanı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "daaire",
+    "example": "Çocuklar bahçede dâire şeklinde oturdu."
+  },
+  {
+    "word": "Dâr",
+    "ottoman": "دار",
+    "meaning": "Ev, yurt; belirli bir kurum veya yer.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "daar",
+    "example": "Dâr-ül fünun, ilim öğretilen yerdi."
+  },
+  {
+    "word": "Dertmend",
+    "ottoman": "دردمند",
+    "meaning": "Dertli, kederli, sıkıntı çeken.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "dertmend",
+    "example": "Dertmend adam, sessizce köşesine çekildi."
+  },
+  {
+    "word": "Destur",
+    "ottoman": "دستور",
+    "meaning": "İzin, müsaade; kural veya yöntem.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "destur",
+    "example": "Destur isteyip odaya girdi."
+  },
+  {
+    "word": "Didâr",
+    "ottoman": "دیدار",
+    "meaning": "Yüz, çehre; görüşme, buluşma.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "didaar",
+    "example": "Didâr için yıllarca yollara düştü."
+  },
+  {
+    "word": "Dilârâ",
+    "ottoman": "دل‌آرا",
+    "meaning": "Gönül süsleyen, gönül alan; güzel ve çekici.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "dilaaraa",
+    "example": "Dilârâ bir manzara karşısında uzun süre kaldı."
+  },
+  {
+    "word": "Dilber",
+    "ottoman": "دلبر",
+    "meaning": "Gönül çelen sevgili; güzel kimse.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "dilber",
+    "example": "Dilber geçerken herkes dönüp baktı."
+  },
+  {
+    "word": "Dildâde",
+    "ottoman": "دل‌داده",
+    "meaning": "Gönül vermiş, âşık.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "dildaade",
+    "example": "Dildâde olduğu şehre dönmek istedi."
+  },
+  {
+    "word": "Dilhûn",
+    "ottoman": "دلخون",
+    "meaning": "İçi kan ağlayan, çok kederli.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "dilhun",
+    "example": "Haberi duyunca dilhûn oldu."
+  },
+  {
+    "word": "Dûçar",
+    "ottoman": "دوچار",
+    "meaning": "Bir duruma uğramış, yakalanmış.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "duçaar",
+    "example": "Beklenmedik bir engelle dûçar oldu."
+  },
+  {
+    "word": "Ebr",
+    "ottoman": "ابر",
+    "meaning": "Bulut.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "ebr",
+    "example": "Gökyüzü ebr ile kaplandı."
+  },
+  {
+    "word": "Ebrû",
+    "ottoman": "ابرو",
+    "meaning": "Kaş; ayrıca kâğıt süsleme sanatı olan ebru kelimesiyle ilişkilidir.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "ebru",
+    "example": "Şair, sevgilinin ebrûsunu yaya benzetti."
+  },
+  {
+    "word": "Ecr",
+    "ottoman": "اجر",
+    "meaning": "Karşılık, mükâfat, ödül.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "ecr",
+    "example": "Emeğinin ecrini mutlaka alacaksın."
+  },
+  {
+    "word": "Ehl",
+    "ottoman": "اهل",
+    "meaning": "Bir işi bilen veya o işle ilgili kimseler; halk, aile.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "ehl",
+    "example": "Ehl-i hüner, sanatını konuşturur."
+  },
+  {
+    "word": "Emel",
+    "ottoman": "امل",
+    "meaning": "Umut, arzu, ulaşılmak istenen şey.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "emel",
+    "example": "Büyük emellerle yola çıktı."
+  },
+  {
+    "word": "Enfüs",
+    "ottoman": "انفس",
+    "meaning": "Nefisler, kişiler; insanın iç dünyası.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "enfüs",
+    "example": "Âfâk ile enfüs arasında bir bağ vardır."
+  },
+  {
+    "word": "Erbâb",
+    "ottoman": "ارباب",
+    "meaning": "Bir işin ustaları veya sahipleri; ehil kimseler.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "erbaab",
+    "example": "Erbâb-ı ilim, toplantıda bir araya geldi."
+  },
+  {
+    "word": "Esbâb",
+    "ottoman": "اسباب",
+    "meaning": "Sebepler, nedenler; bir işin gerektirdiği araçlar.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "esbaab",
+    "example": "Hadisenin esbâbı araştırıldı."
+  },
+  {
+    "word": "Eşref",
+    "ottoman": "اشرف",
+    "meaning": "En şerefli, en değerli.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "eşref",
+    "example": "Eşref saati, doğru zamanda gelen fırsattır."
+  },
+  {
+    "word": "Fâni",
+    "ottoman": "فانی",
+    "meaning": "Geçici, ölümlü; kalıcı olmayan.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "faani",
+    "example": "Dünya fânidir, güzel iz bırakmak kalıcıdır."
+  },
+  {
+    "word": "Fasl-ı bahar",
+    "ottoman": "فصل بهار",
+    "meaning": "İlkbahar mevsimi.",
+    "origin": "Arapça + Farsça",
+    "type": "İsim tamlaması",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "fasl-ı bahaar",
+    "example": "Fasl-ı bahar gelince her yer çiçek açtı."
+  },
+  {
+    "word": "Ferah",
+    "ottoman": "فرح",
+    "meaning": "Sevinç, iç açıklığı, gönül rahatlığı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "ferah",
+    "example": "Mektubu alınca içi ferahladı."
+  },
+  {
+    "word": "Feylesof",
+    "ottoman": "فیلسوف",
+    "meaning": "Filozof; felsefeyle uğraşan düşünür.",
+    "origin": "Yunanca üzerinden Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "feylesof",
+    "example": "Feylesof, soruları cevaplardan daha çok severdi."
+  },
+  {
+    "word": "Gâh",
+    "ottoman": "گاه",
+    "meaning": "Zaman, vakit; bazı birleşiklerde yer veya zaman bildiren unsur.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "gaah",
+    "example": "Gâh güldü, gâh ağladı."
+  },
+  {
+    "word": "Gark",
+    "ottoman": "غرق",
+    "meaning": "Bir şeye batmış, gömülmüş; boğulmuş.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "gark",
+    "example": "Düşüncelere gark olmuştu."
+  },
+  {
+    "word": "Gevher",
+    "ottoman": "گوهر",
+    "meaning": "Cevher, değerli taş; bir şeyin özü.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "gevher",
+    "example": "Gevher, bir ustanın elinde işlenirse parlar."
+  },
+  {
+    "word": "Gonce",
+    "ottoman": "غنچه",
+    "meaning": "Açılmamış çiçek tomurcuğu.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "gonce",
+    "example": "Bahçede gonce güller açmaya hazırdı."
+  },
+  {
+    "word": "Gûş",
+    "ottoman": "گوش",
+    "meaning": "Kulak; dinleme.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "guuş",
+    "example": "Sözlerine gûş etmek isteyen çoktu."
+  },
+  {
+    "word": "Gûyâ",
+    "ottoman": "گویا",
+    "meaning": "Sanki, güya; konuşur gibi, görünüşe göre.",
+    "origin": "Farsça",
+    "type": "Zarf",
+    "category": "Günlük hayat",
+    "pronunciation": "guyaa",
+    "example": "Gûyâ her şeyi biliyormuş gibi konuştu."
+  },
+  {
+    "word": "Hâdim",
+    "ottoman": "خادم",
+    "meaning": "Hizmet eden, görevli.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "haadim",
+    "example": "Hâdim sabah erkenden işe başladı."
+  },
+  {
+    "word": "Hâk",
+    "ottoman": "خاک",
+    "meaning": "Toprak; mecazen yurt veya mezar toprağı.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "haak",
+    "example": "Hâk ile yeksan oldu."
+  },
+  {
+    "word": "Hâkimiyet",
+    "ottoman": "حاکمیت",
+    "meaning": "Egemenlik, yönetme gücü.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "haakimiyet",
+    "example": "Hâkimiyet, adalet ile yürümelidir."
+  },
+  {
+    "word": "Hâmûş",
+    "ottoman": "خاموش",
+    "meaning": "Sessiz, suskun.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "haamuuş",
+    "example": "Gece boyunca şehir hâmûş kaldı."
+  },
+  {
+    "word": "Harîm",
+    "ottoman": "حریم",
+    "meaning": "Korunan, girilmesi sınırlı alan; kutsal veya özel çevre.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "harim",
+    "example": "Harîme izinsiz girilmezdi."
+  },
+  {
+    "word": "Hasbihâl",
+    "ottoman": "حسب حال",
+    "meaning": "Sohbet, dertleşme; hâl hatır konuşması.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "hasbihaal",
+    "example": "Akşam hasbihâl edip dertleştik."
+  },
+  {
+    "word": "Hayrân",
+    "ottoman": "حیران",
+    "meaning": "Şaşkın, hayrete düşmüş; hayranlık duyan.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "hayraan",
+    "example": "Manzaraya hayrân kaldı."
+  },
+  {
+    "word": "Hazan",
+    "ottoman": "خزان",
+    "meaning": "Sonbahar; yaprak dökümü ve solgunluk mevsimi.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "hazan",
+    "example": "Hazan gelince yapraklar altın rengine döndü."
+  },
+  {
+    "word": "Hiciv",
+    "ottoman": "هجو",
+    "meaning": "Yergi, alaylı ve eleştirel anlatım.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "hiciv",
+    "example": "Şair, haksızlığa hicivle karşılık verdi."
+  },
+  {
+    "word": "Hilm",
+    "ottoman": "حلم",
+    "meaning": "Yumuşak huyluluk, sabır ve öfkesini tutabilme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "hilm",
+    "example": "Hilm sahibi, öfkesini yenendir."
+  },
+  {
+    "word": "Hissiyat",
+    "ottoman": "احساسات",
+    "meaning": "Duygular, hisler.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "hissiyat",
+    "example": "Hissiyatını kelimelere dökmek kolay olmadı."
+  },
+  {
+    "word": "Hüsn",
+    "ottoman": "حسن",
+    "meaning": "Güzellik, iyilik.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "hüsn",
+    "example": "Hüsn-i niyet, işin başıdır."
+  },
+  {
+    "word": "İbda",
+    "ottoman": "ابداع",
+    "meaning": "Yaratma, özgün bir eser ortaya koyma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "ibda",
+    "example": "Sanatçı, yeni bir tarz ibda etti."
+  },
+  {
+    "word": "İcaz",
+    "ottoman": "اعجاز",
+    "meaning": "Az sözle çok anlam anlatma; etkileyici anlatım.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "icaaz",
+    "example": "Kısa ve etkili sözleri icaz sanatıdır."
+  },
+  {
+    "word": "İhtilaf",
+    "ottoman": "اختلاف",
+    "meaning": "Anlaşmazlık, görüş ayrılığı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "ihtilaaf",
+    "example": "Aralarında bir ihtilaf çıktı."
+  },
+  {
+    "word": "İhtisar",
+    "ottoman": "اختصار",
+    "meaning": "Kısaltma, özetleme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "ihtisaar",
+    "example": "Rapor ihtisar edilerek sunuldu."
+  },
+  {
+    "word": "İkdam",
+    "ottoman": "اقدام",
+    "meaning": "Girişim, teşebbüs; bir işe cesaretle atılma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "ikdaam",
+    "example": "İkdam gazetesi yıllarca yayımlandı."
+  },
+  {
+    "word": "İmtina",
+    "ottoman": "امتناع",
+    "meaning": "Kaçınma, yapmaktan sakınma; reddetme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "imtinaa",
+    "example": "Oy kullanmaktan imtina etti."
+  },
+  {
+    "word": "İnkişaf",
+    "ottoman": "انکشاف",
+    "meaning": "Açılma, ortaya çıkma, gelişme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "inkişaaf",
+    "example": "Şehir kısa sürede inkişaf etti."
+  },
+  {
+    "word": "İntiba",
+    "ottoman": "انطباع",
+    "meaning": "İzlenim, bir şeyin zihinde bıraktığı etki.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "intibaa",
+    "example": "Gezi bende güzel bir intiba bıraktı."
+  },
+  {
+    "word": "İntibah",
+    "ottoman": "انتباه",
+    "meaning": "Uyanış, ayılma; farkına varma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "intibaah",
+    "example": "İntibah romanı, Namık Kemal'in eseridir."
+  },
+  {
+    "word": "İntizam",
+    "ottoman": "انتظام",
+    "meaning": "Düzen, tertip, düzenlilik.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "intizaam",
+    "example": "İntizam, her başarının temelidir."
+  },
+  {
+    "word": "İnziva",
+    "ottoman": "انزوا",
+    "meaning": "Toplumdan uzaklaşıp yalnız yaşama.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "inziva",
+    "example": "Bir süre inzivaya çekildi."
+  },
+  {
+    "word": "İşve",
+    "ottoman": "عشوه",
+    "meaning": "Naz, cilve, çekici davranış.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "işve",
+    "example": "İşvesiyle herkesi etkiledi."
+  },
+  {
+    "word": "Kâbil",
+    "ottoman": "قابل",
+    "meaning": "Mümkün, olabilir; kabul etmeye elverişli.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "kaabil",
+    "example": "Her şey kâbil, yeter ki istemek olsun."
+  },
+  {
+    "word": "Kadem",
+    "ottoman": "قدم",
+    "meaning": "Ayak; adım, basış.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "kadem",
+    "example": "Eve kadem bastığı gün bahar geldi."
+  },
+  {
+    "word": "Kâh",
+    "ottoman": "گاه",
+    "meaning": "Bazen, ara sıra.",
+    "origin": "Farsça",
+    "type": "Zarf",
+    "category": "Günlük hayat",
+    "pronunciation": "kaah",
+    "example": "Kâh güldük, kâh düşündük."
+  },
+  {
+    "word": "Kâhya",
+    "ottoman": "کدخدا",
+    "meaning": "Bir çiftlik veya konakta işleri yöneten görevli.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "kaahya",
+    "example": "Kâhya, konağın işlerini yürütürdü."
+  },
+  {
+    "word": "Kâmran",
+    "ottoman": "کامران",
+    "meaning": "Muradına ermiş, bahtiyar, mutlu.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "kaamraan",
+    "example": "Kâmran bir hayat sürdü."
+  },
+  {
+    "word": "Kânun",
+    "ottoman": "قانون",
+    "meaning": "Yasa, hukuk kuralı; ayrıca yılın bir ayının eski adı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "kaanun",
+    "example": "Kânun, padişahın fermanıyla yürürlüğe girdi."
+  },
+  {
+    "word": "Kârbân",
+    "ottoman": "کاروان",
+    "meaning": "Kervan; birlikte yolculuk eden topluluk.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "kaarbaan",
+    "example": "Kârbân, çölde sabaha kadar yürüdü."
+  },
+  {
+    "word": "Kârgâh",
+    "ottoman": "کارگاه",
+    "meaning": "Atölye, işlik; üretim yapılan yer.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "kaargaah",
+    "example": "Kârgâhta ustalar çalışıyordu."
+  },
+  {
+    "word": "Kasidehân",
+    "ottoman": "قصیده‌خوان",
+    "meaning": "Kaside okuyan kişi.",
+    "origin": "Arapça + Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "kasidehaan",
+    "example": "Kasidehân, şiiri etkileyici okudu."
+  },
+  {
+    "word": "Kefâlet",
+    "ottoman": "کفالت",
+    "meaning": "Birinin yükümlülüğünü üstlenme, güvence olma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "kefaalet",
+    "example": "Kefâlet verilmeden iş görülmezdi."
+  },
+  {
+    "word": "Kemâl",
+    "ottoman": "کمال",
+    "meaning": "Olgunluk, yetkinlik, mükemmellik.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "kemaal",
+    "example": "Kemâl, sabırla ve emekle gelir."
+  },
+  {
+    "word": "Küşâde",
+    "ottoman": "گشاده",
+    "meaning": "Açık, geniş; ferah ve aydınlık.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "küşaade",
+    "example": "Küşâde bir odada oturduk."
+  },
+  {
+    "word": "Lâl",
+    "ottoman": "لال",
+    "meaning": "Dilsiz; konuşamayan.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "laal",
+    "example": "Korkudan lâl kesildi."
+  },
+  {
+    "word": "Lâl ü gevher",
+    "ottoman": "لعل و گوهر",
+    "meaning": "Yakut ve mücevher; şiirde değerli söz ve güzellik mecazı.",
+    "origin": "Farsça",
+    "type": "İfade",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "laal ü gevher",
+    "example": "Şiir, lâl ü gevher gibi söz süslerle doluydu."
+  },
+  {
+    "word": "Lâyık",
+    "ottoman": "لایق",
+    "meaning": "Uygun, yaraşır, hak eden.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "laayık",
+    "example": "Bu ödüle lâyık biriydi."
+  },
+  {
+    "word": "Mahbub",
+    "ottoman": "محبوب",
+    "meaning": "Sevilen, sevgili.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mahbub",
+    "example": "Mahbub, şairin dizelerinde yaşardı."
+  },
+  {
+    "word": "Mahcup",
+    "ottoman": "محجوب",
+    "meaning": "Utanmış, sıkılmış; yüzü kızarmış.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mahcup",
+    "example": "Hatasını fark edince mahcup oldu."
+  },
+  {
+    "word": "Mahfuz",
+    "ottoman": "محفوظ",
+    "meaning": "Korunmuş, saklanmış.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "mahfuz",
+    "example": "Eserler müzede mahfuzdur."
+  },
+  {
+    "word": "Mahmur",
+    "ottoman": "مخمور",
+    "meaning": "Uykulu, sersem; gözleri süzgün.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mahmur",
+    "example": "Mahmur gözlerle pencereden baktı."
+  },
+  {
+    "word": "Makul",
+    "ottoman": "معقول",
+    "meaning": "Akla uygun, mantıklı.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "makul",
+    "example": "Makul bir teklif getirdi."
+  },
+  {
+    "word": "Maksat",
+    "ottoman": "مقصد",
+    "meaning": "Amaç, hedef, niyet.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "maksat",
+    "example": "Maksat, işi güzelce bitirmek."
+  },
+  {
+    "word": "Malumat",
+    "ottoman": "معلومات",
+    "meaning": "Bilgi, haber ve öğrenilmiş şeyler.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "malumaat",
+    "example": "Malumat, çalışıp okuyanın hazinesidir."
+  },
+  {
+    "word": "Marifet",
+    "ottoman": "معرفت",
+    "meaning": "Beceri, ustalık; bilgi ve hüner.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "marifet",
+    "example": "Marifet, iltifata tabidir."
+  },
+  {
+    "word": "Mazhar",
+    "ottoman": "مظهر",
+    "meaning": "Bir nimete veya duruma erişmiş kimse; görünme yeri.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mazhar",
+    "example": "Büyük bir iltifata mazhar oldu."
+  },
+  {
+    "word": "Meftun",
+    "ottoman": "مفتون",
+    "meaning": "Tutkun, büyülenmiş, hayran kalmış.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "meftun",
+    "example": "Güzelliğine meftun oldu."
+  },
+  {
+    "word": "Meftuniyet",
+    "ottoman": "مفتونیت",
+    "meaning": "Hayranlık ve tutkunluk hâli.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "meftuniyet",
+    "example": "Sanata meftuniyeti herkesçe biliniyordu."
+  },
+  {
+    "word": "Mehaz",
+    "ottoman": "ماخذ",
+    "meaning": "Kaynak, dayanak; bilgi alınan eser.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "mehaaz",
+    "example": "Bu bilginin mehazı eski bir kitaptı."
+  },
+  {
+    "word": "Melâl",
+    "ottoman": "ملال",
+    "meaning": "Usanç, keder, iç sıkıntısı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "melaal",
+    "example": "Yüzünde bir melâl vardı."
+  },
+  {
+    "word": "Mest",
+    "ottoman": "مست",
+    "meaning": "Sarhoş; mecazen kendinden geçmiş, coşkulu.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "mest",
+    "example": "Güzel müzik herkesi mest etti."
+  },
+  {
+    "word": "Meşakkat",
+    "ottoman": "مشقت",
+    "meaning": "Zahmet, güçlük, sıkıntı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "meşakkat",
+    "example": "Meşakkatli bir yolculuktan sonra vardık."
+  },
+  {
+    "word": "Meş’um",
+    "ottoman": "مشؤوم",
+    "meaning": "Uğursuz, kötüye işaret eden.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "meşum",
+    "example": "Meş’um bir haber duymuşlardı."
+  },
+  {
+    "word": "Metruk",
+    "ottoman": "متروک",
+    "meaning": "Terk edilmiş, kullanılmayan.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "metruk",
+    "example": "Metruk ev, yıllardır boş duruyordu."
+  },
+  {
+    "word": "Mevhum",
+    "ottoman": "موهوم",
+    "meaning": "Gerçekte olmayan, hayalî, kuruntuya dayalı.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mevhum",
+    "example": "Mevhum tehlikeler yüzünden telaşlandı."
+  },
+  {
+    "word": "Mihman",
+    "ottoman": "مهمان",
+    "meaning": "Misafir, konuk.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "mihmaan",
+    "example": "Mihman, kapıdan girer girmez ağırlandı."
+  },
+  {
+    "word": "Mihmandar",
+    "ottoman": "مهماندار",
+    "meaning": "Misafiri ağırlamakla görevli kişi.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "mihmandaar",
+    "example": "Mihmandar, konukları şehri gezdirdi."
+  },
+  {
+    "word": "Mübah",
+    "ottoman": "مباح",
+    "meaning": "Yapılması dinen serbest olan; izin verilmiş.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Devlet ve toplum",
+    "pronunciation": "mübaah",
+    "example": "Bu davranış mübah sayılırdı."
+  },
+  {
+    "word": "Müdrik",
+    "ottoman": "مدرک",
+    "meaning": "Kavrayan, anlayan; idrak sahibi.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "müdrik",
+    "example": "Müdrik biri, sözünü tartarak söyler."
+  },
+  {
+    "word": "Müfret",
+    "ottoman": "مفرد",
+    "meaning": "Tekil, bir tane olan; dil bilgisinde tekil biçim.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "müfret",
+    "example": "Müfret kelime, çoğul eki almamıştır."
+  },
+  {
+    "word": "Mükâfat",
+    "ottoman": "مکافات",
+    "meaning": "Ödül, iyiliğe karşılık verilen karşılık.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "mükaafat",
+    "example": "Çalışmasının mükâfatını aldı."
+  },
+  {
+    "word": "Mülâhaza",
+    "ottoman": "ملاحظه",
+    "meaning": "Düşünce, değerlendirme; dikkate alma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "mülaahaza",
+    "example": "Mülâhazalarınızı lütfen bizimle paylaşın."
+  },
+  {
+    "word": "Münasebet",
+    "ottoman": "مناسبت",
+    "meaning": "İlişki, bağlantı; uygunluk.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "münaasebet",
+    "example": "Aralarında bir münasebet kurulmuştu."
+  },
+  {
+    "word": "Münevver",
+    "ottoman": "منور",
+    "meaning": "Aydın, kültürlü; ışıklandırılmış.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "münevver",
+    "example": "Münevver bir genç, topluma ışık tutar."
+  },
+  {
+    "word": "Münezzih",
+    "ottoman": "منزه",
+    "meaning": "Temiz ve kusurdan uzak tutan; tenzih eden.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "münezzih",
+    "example": "O, böyle küçük hesaplardan münezzehtir."
+  },
+  {
+    "word": "Müptela",
+    "ottoman": "مبتلا",
+    "meaning": "Bir alışkanlığa veya derde tutulmuş.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "müptela",
+    "example": "Kitaplara müptela olmuştu."
+  },
+  {
+    "word": "Mürur",
+    "ottoman": "مرور",
+    "meaning": "Geçip gitme; zamanın akışı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "mürur",
+    "example": "Mürur-ı zaman, yaraları sarar."
+  },
+  {
+    "word": "Müşfik",
+    "ottoman": "مشفق",
+    "meaning": "Şefkatli, merhametli.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "müşfik",
+    "example": "Müşfik bir bakışla onu karşıladı."
+  },
+  {
+    "word": "Müşkül",
+    "ottoman": "مشکل",
+    "meaning": "Zor, güç, çözülmesi kolay olmayan.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "müşkül",
+    "example": "Müşkül bir durumda kaldık."
+  },
+  {
+    "word": "Mütebessim",
+    "ottoman": "متبسم",
+    "meaning": "Gülümseyen, tebessüm eden.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mütebessim",
+    "example": "Mütebessim bir yüzle selamladı."
+  },
+  {
+    "word": "Mütefekkir",
+    "ottoman": "متفکر",
+    "meaning": "Derin düşünen, fikir üreten kimse.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "mütefekkir",
+    "example": "Mütefekkir, soruları derinleştirir."
+  },
+  {
+    "word": "Mütemadi",
+    "ottoman": "متمادی",
+    "meaning": "Aralıksız süren, devamlı.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "mütemaadi",
+    "example": "Mütemadi bir yağmur başladı."
+  },
+  {
+    "word": "Mütevazı",
+    "ottoman": "متواضع",
+    "meaning": "Alçak gönüllü, gösterişsiz.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "mütevaazı",
+    "example": "Mütevazı biri, başarısını gizler."
+  },
+  {
+    "word": "Nâçiz",
+    "ottoman": "ناچیز",
+    "meaning": "Değersiz, önemsiz; alçakgönüllülük ifadesi.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "naaçiz",
+    "example": "Nâçiz hizmetlerimi kabul buyurun."
+  },
+  {
+    "word": "Nâgehân",
+    "ottoman": "ناگهان",
+    "meaning": "Ansızın, birdenbire.",
+    "origin": "Farsça",
+    "type": "Zarf",
+    "category": "Günlük hayat",
+    "pronunciation": "naagehaan",
+    "example": "Nâgehân bir yağmur bastırdı."
+  },
+  {
+    "word": "Nâkıs",
+    "ottoman": "ناقص",
+    "meaning": "Eksik, tamamlanmamış.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "naakıs",
+    "example": "Nâkıs kalan işi tamamladık."
+  },
+  {
+    "word": "Nârin",
+    "ottoman": "نازک",
+    "meaning": "İnce, zarif, hassas.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "naarin",
+    "example": "Nârin bir çiçekti."
+  },
+  {
+    "word": "Nâzenin",
+    "ottoman": "نازنین",
+    "meaning": "Nazlı, sevimli, değerli ve ince ruhlu.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "naazenin",
+    "example": "Nâzenin bir kız çocuğu, annesinin gözbebeğiydi."
+  },
+  {
+    "word": "Nedâmet",
+    "ottoman": "ندامت",
+    "meaning": "Pişmanlık, yaptığına üzülme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "nedaamet",
+    "example": "Yaptığına nedâmet getirdi."
+  },
+  {
+    "word": "Nedim",
+    "ottoman": "ندیم",
+    "meaning": "Sohbet arkadaşı; hükümdar veya devlet büyüğünün yakınında bulunan kimse.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "nedim",
+    "example": "Nedim, sultanın sohbet arkadaşıydı."
+  },
+  {
+    "word": "Nefha",
+    "ottoman": "نفحه",
+    "meaning": "Esinti, hafif koku; ilham veren manevi esinti.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "nefha",
+    "example": "Bahçeden bir çiçek nefhası geldi."
+  },
+  {
+    "word": "Nesîm",
+    "ottoman": "نسیم",
+    "meaning": "Hafif, tatlı rüzgâr.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "nesim",
+    "example": "Nesîm esintisi yüzünü okşadı."
+  },
+  {
+    "word": "Neşve",
+    "ottoman": "نشوه",
+    "meaning": "Coşku, keyif, sevinç.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "neşve",
+    "example": "Neşve ile şarkı söyledi."
+  },
+  {
+    "word": "Nevbahar",
+    "ottoman": "نوبهار",
+    "meaning": "İlkbahar; yeni bahar.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "nevbahaar",
+    "example": "Nevbahar gelince bahçe yeşerdi."
+  },
+  {
+    "word": "Nevha",
+    "ottoman": "نوحه",
+    "meaning": "Ağıt, yas ve matem ifadesi.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "nevha",
+    "example": "Nevha dinleyenleri duygulandırdı."
+  },
+  {
+    "word": "Niyaz",
+    "ottoman": "نیاز",
+    "meaning": "Dilek, yakarış, rica; alçak gönüllü istek.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "niyaaz",
+    "example": "Niyaz edip dilek diledi."
+  },
+  {
+    "word": "Pâyidar",
+    "ottoman": "پایدار",
+    "meaning": "Kalıcı, dayanıklı, sürekli.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "paayidaar",
+    "example": "Pâyidar bir dostluk kurdular."
+  },
+  {
+    "word": "Peymâne",
+    "ottoman": "پیمانه",
+    "meaning": "Kadeh; ölçü kabı.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "peymaane",
+    "example": "Sâkî, peymâneyi doldurup uzattı."
+  },
+  {
+    "word": "Pîr",
+    "ottoman": "پیر",
+    "meaning": "Yaşlı, bilge; tarikat büyüğü.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "piir",
+    "example": "Pîr, dervişlere yol gösterirdi."
+  },
+  {
+    "word": "Râci",
+    "ottoman": "راجع",
+    "meaning": "İlgili, dair; bir konuya ilişkin.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "raaci",
+    "example": "Bu mesele eğitim konusuna râcidir."
+  },
+  {
+    "word": "Râh",
+    "ottoman": "راه",
+    "meaning": "Yol, yöntem.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "raah",
+    "example": "Râh-ı hak, doğru yoldur."
+  },
+  {
+    "word": "Râm",
+    "ottoman": "رام",
+    "meaning": "Uysal, itaatkâr; boyun eğmiş.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "raam",
+    "example": "Güzel sözle en inatçı gönlü bile râm etti."
+  },
+  {
+    "word": "Rehâ",
+    "ottoman": "رها",
+    "meaning": "Kurtuluş, özgür kalma.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "rehaa",
+    "example": "Zincirlerinden rehâ oldu."
+  },
+  {
+    "word": "Rengîn",
+    "ottoman": "رنگین",
+    "meaning": "Renkli; canlı ve süslü.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "rengiin",
+    "example": "Rengîn bir kumaşla süslenmişti."
+  },
+  {
+    "word": "Rûşen",
+    "ottoman": "روشن",
+    "meaning": "Aydınlık, parlak; açık ve anlaşılır.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "ruuşen",
+    "example": "Rûşen bir sabaha uyandık."
+  },
+  {
+    "word": "Sâf",
+    "ottoman": "صاف",
+    "meaning": "Temiz, duru, katışıksız.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "saaf",
+    "example": "Sâf bir gönülle dua etti."
+  },
+  {
+    "word": "Sâfi",
+    "ottoman": "صافی",
+    "meaning": "Arı, temiz, duru; saflaştırılmış.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "saafi",
+    "example": "Sâfi su, pınardan çıkar."
+  },
+  {
+    "word": "Sâye",
+    "ottoman": "سایه",
+    "meaning": "Gölge; koruma ve himaye.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "saaye",
+    "example": "Sâye altında dinlendik."
+  },
+  {
+    "word": "Serâpâ",
+    "ottoman": "سراپا",
+    "meaning": "Baştan ayağa, bütünüyle.",
+    "origin": "Farsça",
+    "type": "Zarf",
+    "category": "Günlük hayat",
+    "pronunciation": "seraapaa",
+    "example": "Serâpâ ıslanarak eve geldi."
+  },
+  {
+    "word": "Serâser",
+    "ottoman": "سراسر",
+    "meaning": "Baştan başa, her tarafı.",
+    "origin": "Farsça",
+    "type": "Zarf",
+    "category": "Günlük hayat",
+    "pronunciation": "seraaser",
+    "example": "Serâser güzel bir ova vardı."
+  },
+  {
+    "word": "Serencâm",
+    "ottoman": "سرانجام",
+    "meaning": "Sonuç, akıbet, işin vardığı yer.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "serencaam",
+    "example": "Serencâm, sabrın meyvesi oldu."
+  },
+  {
+    "word": "Serâzâd",
+    "ottoman": "سرافراز",
+    "meaning": "Başı dik, onurlu, gururlu.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "seraazaad",
+    "example": "Serâzâd bir duruşla konuştu."
+  },
+  {
+    "word": "Serbülent",
+    "ottoman": "سربلند",
+    "meaning": "Başı dik, onurlu; başarılı.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "serbülent",
+    "example": "Serbülent biri, onurundan taviz vermez."
+  },
+  {
+    "word": "Serkeş",
+    "ottoman": "سرکش",
+    "meaning": "Asi, baş eğmeyen, dik başlı.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "serkeş",
+    "example": "Serkeş at, dizginlere boyun eğmedi."
+  },
+  {
+    "word": "Serlevha",
+    "ottoman": "سرلوحه",
+    "meaning": "Başlık; bir yazı veya levhanın üst kısmındaki yazı.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "serlevha",
+    "example": "Haberin serlevhası dikkat çekiciydi."
+  },
+  {
+    "word": "Sermaye",
+    "ottoman": "سرمایه",
+    "meaning": "Bir işin kurulması ve yürütülmesi için gereken ana varlık.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "sermaye",
+    "example": "Sermayesi azdı ama azmi çoktu."
+  },
+  {
+    "word": "Seyrân",
+    "ottoman": "سیران",
+    "meaning": "Gezip dolaşma, seyretme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "seyraan",
+    "example": "Boğazda seyrâna çıktık."
+  },
+  {
+    "word": "Sîne",
+    "ottoman": "سینه",
+    "meaning": "Göğüs, bağır; gönül.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "siine",
+    "example": "Sînesinde derin bir yara vardı."
+  },
+  {
+    "word": "Sûret",
+    "ottoman": "صورت",
+    "meaning": "Biçim, görünüş, yüz; bir şeyin dış görünüşü.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "suuret",
+    "example": "Sûret, insanın aynasıdır."
+  },
+  {
+    "word": "Şeb",
+    "ottoman": "شب",
+    "meaning": "Gece.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "şeb",
+    "example": "Şeb-i yelda, yılın en uzun gecesidir."
+  },
+  {
+    "word": "Şebâb",
+    "ottoman": "شباب",
+    "meaning": "Gençlik, delikanlılık çağı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "şebaab",
+    "example": "Şebâb çağında herkes hayalperesttir."
+  },
+  {
+    "word": "Şebnem",
+    "ottoman": "شبنم",
+    "meaning": "Çiy, sabah vakti bitkiler üzerinde oluşan su damlaları.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "şebnem",
+    "example": "Gülün üzerinde şebnem parladı."
+  },
+  {
+    "word": "Şehd",
+    "ottoman": "شهد",
+    "meaning": "Bal; tatlı ve hoş şey.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "şehd",
+    "example": "Şehd gibi tatlı sözler söyledi."
+  },
+  {
+    "word": "Şehnaz",
+    "ottoman": "شهناز",
+    "meaning": "Çok nazlı, güzel; ayrıca klasik Türk musikisinde makam adı.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "şehnaaz",
+    "example": "Şehnaz bir yürüyüşle içeri girdi."
+  },
+  {
+    "word": "Şem",
+    "ottoman": "شمع",
+    "meaning": "Mum.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "şem",
+    "example": "Odada tek bir şem yanıyordu."
+  },
+  {
+    "word": "Şems",
+    "ottoman": "شمس",
+    "meaning": "Güneş.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "şems",
+    "example": "Şems, sabahın ilk ışığında doğdu."
+  },
+  {
+    "word": "Şevk",
+    "ottoman": "شوق",
+    "meaning": "İstek, coşku, heves ve özlem.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "şevk",
+    "example": "Şevkle çalışmaya koyuldu."
+  },
+  {
+    "word": "Şive",
+    "ottoman": "شیوه",
+    "meaning": "Tarz, üslup, söyleyiş biçimi; nazlı davranış.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "şive",
+    "example": "Şivesinden hangi şehirden geldiği anlaşılıyordu."
+  },
+  {
+    "word": "Tâb",
+    "ottoman": "تاب",
+    "meaning": "Parlaklık, güç, dayanma kuvveti.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "taab",
+    "example": "Tâb ve takat kalmamıştı."
+  },
+  {
+    "word": "Tâbi",
+    "ottoman": "تابع",
+    "meaning": "Bağlı, uyan, birine veya bir şeye bağlı olan.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Devlet ve toplum",
+    "pronunciation": "taabi",
+    "example": "Kurallara tâbi olmak zorundaydı."
+  },
+  {
+    "word": "Tâbir",
+    "ottoman": "تعبیر",
+    "meaning": "Yorum, açıklama; özellikle rüya yorumu.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "taabir",
+    "example": "Rüyasını tâbir ettirmek istedi."
+  },
+  {
+    "word": "Tâhir",
+    "ottoman": "طاهر",
+    "meaning": "Temiz, pak.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "taahir",
+    "example": "Tâhir bir niyetle yola çıktı."
+  },
+  {
+    "word": "Tâkat",
+    "ottoman": "طاقت",
+    "meaning": "Güç, dayanma kuvveti.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "taakat",
+    "example": "Yürümeye tâkati kalmadı."
+  },
+  {
+    "word": "Tanzim",
+    "ottoman": "تنظیم",
+    "meaning": "Düzenleme, tertip etme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "tanzim",
+    "example": "Raporu özenle tanzim etti."
+  },
+  {
+    "word": "Taravet",
+    "ottoman": "طراوت",
+    "meaning": "Tazelik, canlılık, dirilik.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "taravet",
+    "example": "Çiçeklerin taravetini korumak için suladı."
+  },
+  {
+    "word": "Tebdil",
+    "ottoman": "تبدیل",
+    "meaning": "Değiştirme, başka bir şekle sokma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "tebdil",
+    "example": "Kıyafetini tebdil ederek şehri gezdi."
+  },
+  {
+    "word": "Teessür",
+    "ottoman": "تأثر",
+    "meaning": "Etkilenme, duygulanma, üzülme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "teessür",
+    "example": "Haberi duyunca teessür duydu."
+  },
+  {
+    "word": "Teşrin",
+    "ottoman": "تشرین",
+    "meaning": "Ekim ve kasım aylarının eski adlarında kullanılan unsur.",
+    "origin": "Süryanice üzerinden Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "teşrin",
+    "example": "Teşrin ayında yapraklar dökülür."
+  },
+  {
+    "word": "Tılsım",
+    "ottoman": "طلسم",
+    "meaning": "Gizemli güç taşıdığına inanılan işaret veya nesne; sır.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "tılsım",
+    "example": "Tılsımı bozan kişi cesaretiyle tanındı."
+  },
+  {
+    "word": "Tiryak",
+    "ottoman": "تریاک",
+    "meaning": "Afyon; tarihî metinlerde ilaç veya panzehir anlamları da bulunur.",
+    "origin": "Farsça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "tiryaak",
+    "example": "Tiryak, eski metinlerde ilaç olarak geçerdi."
+  },
+  {
+    "word": "Ubudiyet",
+    "ottoman": "عبودیت",
+    "meaning": "Kulluk, bağlılık, hizmet etme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "ubudiyet",
+    "example": "Ubudiyet, içten bir bağlılık ister."
+  },
+  {
+    "word": "Ukde",
+    "ottoman": "عقده",
+    "meaning": "Düğüm; çözülmemiş mesele veya iç sıkıntısı.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "ukde",
+    "example": "Gönlünde hâlâ çözülmemiş bir ukde vardı."
+  },
+  {
+    "word": "Ulvî",
+    "ottoman": "علوی",
+    "meaning": "Yüce, yüksek, manevi bakımdan üstün.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "ulvi",
+    "example": "Ulvî bir amaç uğruna çalıştı."
+  },
+  {
+    "word": "Ümran",
+    "ottoman": "عمران",
+    "meaning": "Bayındırlık, mamurluk; toplumsal gelişme ve medeniyet.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Devlet ve toplum",
+    "pronunciation": "ümraan",
+    "example": "Şehir, kısa sürede ümrana kavuştu."
+  },
+  {
+    "word": "Vâsi",
+    "ottoman": "واسع",
+    "meaning": "Geniş, bol, kapsamlı.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Günlük hayat",
+    "pronunciation": "vaasi",
+    "example": "Vâsi bir alan, herkese yetti."
+  },
+  {
+    "word": "Vâsıl",
+    "ottoman": "واصل",
+    "meaning": "Ulaşmış, erişmiş, kavuşmuş.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "vaasıl",
+    "example": "Sonunda muradına vâsıl oldu."
+  },
+  {
+    "word": "Vecd",
+    "ottoman": "وجد",
+    "meaning": "Coşkun manevi heyecan, kendinden geçme.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "vecd",
+    "example": "Vecd hâlinde sema etti."
+  },
+  {
+    "word": "Vefk",
+    "ottoman": "وفق",
+    "meaning": "Uygunluk, uyuşma; geleneksel inanışlarda tılsımlı şekil.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "vefk",
+    "example": "Vefk, eski metinlerde uyumu anlatır."
+  },
+  {
+    "word": "Vuslat",
+    "ottoman": "وصلت",
+    "meaning": "Kavuşma, erişme; sevgiliye ulaşma.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Edebiyat ve sanat",
+    "pronunciation": "vuslat",
+    "example": "Vuslat, hasretin sonudur."
+  },
+  {
+    "word": "Yegâne",
+    "ottoman": "یگانه",
+    "meaning": "Biricik, tek, eşsiz.",
+    "origin": "Farsça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "yegaane",
+    "example": "Yegâne umudu sabretmekti."
+  },
+  {
+    "word": "Yekûn",
+    "ottoman": "یکون",
+    "meaning": "Toplam, bütün, genel miktar.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Bilim ve eğitim",
+    "pronunciation": "yekun",
+    "example": "Yekûn, hesabın sonunda belli oldu."
+  },
+  {
+    "word": "Zâhir",
+    "ottoman": "ظاهر",
+    "meaning": "Açık, görünen, belli olan.",
+    "origin": "Arapça",
+    "type": "Sıfat",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "zaahir",
+    "example": "Zâhir olan, gizli kalmaz."
+  },
+  {
+    "word": "Zâhiren",
+    "ottoman": "ظاهرا",
+    "meaning": "Görünüşte, dışarıdan bakıldığında.",
+    "origin": "Arapça",
+    "type": "Zarf",
+    "category": "Günlük hayat",
+    "pronunciation": "zaahiren",
+    "example": "Zâhiren sakin görünüyordu."
+  },
+  {
+    "word": "Zevk",
+    "ottoman": "ذوق",
+    "meaning": "Hoşlanma, tat alma; estetik beğeni.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "zevk",
+    "example": "Zevk, sanatı anlamaktan gelir."
+  },
+  {
+    "word": "Zînet",
+    "ottoman": "زینت",
+    "meaning": "Süs, bezek, güzellik veren şey.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Günlük hayat",
+    "pronunciation": "ziinet",
+    "example": "Zînet eşyalarını sandığa koydu."
+  },
+  {
+    "word": "Zühd",
+    "ottoman": "زهد",
+    "meaning": "Dünya nimetlerine aşırı bağlanmama, sade yaşama.",
+    "origin": "Arapça",
+    "type": "İsim",
+    "category": "Duygu ve düşünce",
+    "pronunciation": "zühd",
+    "example": "Zühd hayatı, sadelik ister."
+  }
+]

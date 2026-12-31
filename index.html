@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231d">
+  <meta name="description" content="Lügat — Osmanlı Türkçesi kelimelerini keşfetmek ve öğrenmek için dijital sözlük.">
+  <title>Lügat — Osmanlı Türkçesini keşfet</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config={theme:{extend:{fontFamily:{sans:['DM Sans','sans-serif'],serif:['Playfair Display','serif']},colors:{forest:'#17231d',moss:'#526b55',paper:'#f5f3ec',sand:'#e8e3d5',brass:'#b18a50'}}}};
+  </script>
+  <style>
+    :root{color-scheme:light} body{background:#f5f3ec;color:#17231d} .serif{font-family:'Playfair Display',serif}
+    .grain{background-image:radial-gradient(rgba(23,35,29,.045) .7px,transparent .7px);background-size:6px 6px}
+    .card{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.card:hover{transform:translateY(-3px);box-shadow:0 16px 35px rgba(23,35,29,.08);border-color:#bdb8a8}
+    .tab-active{background:#17231d;color:#fff}.tab{transition:.2s}.flip-inner{transition:transform .5s;transform-style:preserve-3d}.flip.is-open .flip-inner{transform:rotateY(180deg)}
+    .flip-face{backface-visibility:hidden}.flip-back{transform:rotateY(180deg);backface-visibility:hidden}
+    .arabic{font-family:serif;direction:rtl}.hide-scroll::-webkit-scrollbar{display:none}
+    button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b18a50;outline-offset:3px}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+    .view{scroll-margin-top:90px}
+    html{scrollbar-width:thin;scrollbar-color:#526b55 transparent}
+    @supports selector(::-webkit-scrollbar){html{scrollbar-width:auto;scrollbar-color:auto}}
+    ::-webkit-scrollbar{width:12px}
+    ::-webkit-scrollbar-track{background:#e8e3d5}
+    ::-webkit-scrollbar-thumb{background:linear-gradient(#526b55,#17231d);border-radius:999px;border:3px solid #e8e3d5}
+    ::-webkit-scrollbar-thumb:hover{background:#b18a50}
+  </style>
+</head>
+<body class="font-sans grain min-h-screen">
+  <header class="sticky top-0 z-40 border-b border-[#e4e0d5] bg-paper/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 h-[76px] flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3" aria-label="Lügat ana sayfa">
+        <span class="w-11 h-11 rounded-2xl bg-forest text-[#f4ead6] grid place-items-center text-3xl serif">ل</span>
+        <span><span class="block serif text-[25px] leading-none font-semibold">lügat</span><span class="block text-[9px] uppercase tracking-[.25em] text-stone-500 mt-1">Osmanlı Türkçesi</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-2 text-sm" aria-label="Ana menü">
+        <button class="tab tab-active rounded-full px-4 py-2" data-view="learn">Öğren</button>
+        <button class="tab rounded-full px-4 py-2 hover:bg-white" data-view="archive">Kelime arşivi</button>
+        <button class="tab rounded-full px-4 py-2 hover:bg-white" data-view="quiz">Kendini sına</button>
+        <button class="tab rounded-full px-4 py-2 hover:bg-white" data-view="saved">Kaydettiklerim</button>
+      </nav>
+      <button id="mobileMenu" class="md:hidden border border-[#d8d3c6] rounded-full px-3 py-2 text-sm">Menü ☰</button>
+    </div>
+    <nav id="mobileNav" class="hidden md:hidden border-t border-[#e4e0d5] px-5 py-3 flex-wrap gap-2">
+      <button class="tab tab-active rounded-full px-4 py-2 text-sm" data-view="learn">Öğren</button><button class="tab rounded-full px-4 py-2 text-sm" data-view="archive">Kelime arşivi</button><button class="tab rounded-full px-4 py-2 text-sm" data-view="quiz">Kendini sına</button><button class="tab rounded-full px-4 py-2 text-sm" data-view="saved">Kaydettiklerim</button>
+    </nav>
+  </header>
+
+  <main id="home" class="max-w-7xl mx-auto px-5 md:px-8">
+    <section class="pt-12 md:pt-20 pb-10 grid lg:grid-cols-[1.1fr_.9fr] gap-10 items-center">
+      <div>
+        <div class="flex items-center gap-3 text-[10px] uppercase tracking-[.25em] font-bold text-moss mb-6"><span class="w-8 h-px bg-moss"></span> Kelimelerin hafızasına yolculuk</div>
+        <h1 class="serif text-5xl sm:text-6xl md:text-7xl leading-[1.04] tracking-[-.04em]">Eski kelimeler.<br><em class="text-moss">Yeni keşifler.</em></h1>
+        <p class="mt-6 max-w-xl text-stone-600 leading-8">Osmanlı Türkçesinin kelimelerini yalnızca aramayın; her gün yeni kelimeler öğrenin, anlamlarını keşfedin ve öğrendiklerinizi kalıcı hâle getirin.</p>
+        <div class="mt-8 flex flex-wrap gap-3"><button data-view="learn" class="bg-forest text-white rounded-full px-6 py-3.5 text-sm font-semibold hover:bg-moss">Kelime öğren <span class="ml-4">↓</span></button><button data-view="archive" class="border border-forest/30 rounded-full px-6 py-3.5 text-sm font-semibold hover:bg-sand">Arşivi keşfet <span class="ml-4">↓</span></button></div>
+        <div class="mt-10 flex flex-wrap gap-8 text-sm"><div><div id="heroCount" class="serif text-3xl">282</div><div class="text-xs text-stone-500 mt-1">Başlangıç maddesi</div></div><div><div id="heroLearned" class="serif text-3xl">0</div><div class="text-xs text-stone-500 mt-1">Öğrendiğin kelime</div></div><div><div id="heroSaved" class="serif text-3xl">0</div><div class="text-xs text-stone-500 mt-1">Kaydedilen kelime</div></div></div>
+      </div>
+      <div class="relative max-w-lg w-full lg:ml-auto">
+        <div class="absolute -inset-3 border border-[#d8d2c3] rounded-[2rem] rotate-[-4deg]"></div>
+        <div class="relative rounded-[1.8rem] bg-[#e8e3d5] min-h-[340px] p-8 md:p-10 flex flex-col justify-between overflow-hidden">
+          <div class="absolute -right-4 -top-12 text-[220px] leading-none text-[#dcd5c4] serif select-none">ع</div>
+          <div class="relative"><div class="text-[10px] uppercase tracking-[.25em] text-stone-500 font-bold">Bugünün kelimesi</div><div id="dailyWord" class="serif text-5xl md:text-6xl mt-6">Muhabbet</div><div id="dailyOttoman" class="arabic text-3xl text-stone-500 mt-3">محبت</div><button data-speak="daily" class="mt-3 rounded-full border border-forest/25 px-4 py-2 text-sm hover:bg-white">🔊 Dinle</button></div>
+          <div class="relative border-t border-[#d0c9b8] pt-5 mt-12"><div id="dailyCategory" class="text-[10px] uppercase tracking-[.2em] text-moss font-bold">Duygu ve düşünce</div><p id="dailyMeaning" class="serif text-2xl mt-2">Sevgi, dostluk ve içten sohbet.</p><button id="dailyOpen" class="mt-4 text-sm font-semibold underline underline-offset-4">Bu kelimeyi incele ↗</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-8">
+      <div class="bg-forest text-[#f5f1e7] rounded-[1.6rem] p-5 md:p-7 grid md:grid-cols-[1fr_auto] gap-5 items-center">
+        <div><div class="text-[10px] uppercase tracking-[.23em] text-[#c8b58e] font-bold">Öğrenme yolculuğun</div><div class="serif text-2xl mt-2">Her kelime yeni bir kapı açar.</div><p class="text-sm text-white/60 mt-2">İlerlemen bu cihazda saklanır. Dilediğin zaman kaldığın yerden devam edebilirsin.</p></div>
+        <div class="md:min-w-[240px]"><div class="flex justify-between text-xs text-white/60 mb-2"><span>Öğrenme ilerlemesi</span><span id="progressText">0 / 282</span></div><div class="h-2 bg-white/15 rounded-full overflow-hidden"><div id="progressBar" class="h-full bg-[#c8b58e] rounded-full" style="width:0%"></div></div></div>
+      </div>
+    </section>
+
+    <section id="learnView" class="view py-12 md:py-16">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8"><div><div class="text-[10px] uppercase tracking-[.24em] text-moss font-bold mb-3">01 / Öğren</div><h2 class="serif text-4xl md:text-5xl">Kelime kartları</h2><p class="text-stone-500 mt-3">Önce kelimeyi gör, sonra kartı çevirerek anlamını öğren.</p></div><div class="text-sm text-stone-500">Sıra: <span id="cardNumber" class="font-semibold text-forest">1</span></div></div>
+      <div class="grid lg:grid-cols-[1fr_290px] gap-5">
+        <div id="learnCard" class="flip min-h-[420px] [perspective:1200px]">
+          <div class="flip-inner relative h-full min-h-[420px]">
+            <div class="flip-face absolute inset-0 bg-[#e8e3d5] border border-[#d9d2c1] rounded-[2rem] p-7 md:p-12 flex flex-col justify-between text-center">
+              <div class="flex justify-between text-[10px] uppercase tracking-[.2em] text-moss font-bold"><span id="learnCat">Günlük hayat</span><span>Kelime kartı</span></div>
+              <div><div id="learnWord" class="serif text-5xl md:text-7xl">Muhabbet</div><div id="learnOttoman" class="arabic text-3xl md:text-4xl text-stone-500 mt-4">محبت</div><button data-speak="card" class="mt-4 rounded-full border border-forest/25 px-4 py-2 text-sm hover:bg-white">🔊 Dinle</button><p class="text-xs text-stone-400 mt-7">Anlamını görmek için kartı çevir</p></div>
+              <div class="flex justify-center"><button id="revealBtn" class="bg-forest text-white rounded-full px-7 py-3.5 text-sm font-semibold hover:bg-moss">Anlamını göster ↻</button></div>
+            </div>
+            <div class="flip-back absolute inset-0 bg-white border border-[#ded9cd] rounded-[2rem] p-7 md:p-12 flex flex-col justify-between text-center">
+              <div class="flex justify-between text-[10px] uppercase tracking-[.2em] text-moss font-bold"><span id="answerCat">Günlük hayat</span><span>Anlamı</span></div>
+              <div><div id="answerWord" class="serif text-3xl text-stone-400">Muhabbet</div><p id="answerMeaning" class="serif text-2xl md:text-3xl leading-relaxed mt-5">Sevgi, dostluk ve içten sohbet.</p><p id="answerExample" class="text-stone-500 italic mt-5 text-sm md:text-base"></p><div id="answerPron" class="text-xs text-stone-400 mt-2"></div><div id="answerMeta" class="text-xs uppercase tracking-[.15em] text-moss mt-4">Arapça · İsim</div></div>
+              <div class="flex flex-wrap justify-center gap-3"><button id="learnedBtn" class="bg-moss text-white rounded-full px-6 py-3 text-sm font-semibold">✓ Öğrendim</button><button id="againBtn" class="border border-forest/25 rounded-full px-6 py-3 text-sm font-semibold">Tekrar et</button></div>
+            </div>
+          </div>
+        </div>
+        <aside class="bg-white border border-[#e4e0d5] rounded-[2rem] p-7 flex flex-col justify-between">
+          <div><div class="text-[10px] uppercase tracking-[.2em] text-moss font-bold">Kişisel kelime defterin</div><h3 class="serif text-3xl mt-4">Unutma, tekrar et.</h3><p class="text-sm text-stone-500 leading-6 mt-3">Önemli bulduğun kelimeleri kaydet. Öğrendiklerini işaretleyerek ilerlemeni takip et.</p></div>
+          <div class="mt-10"><div class="grid grid-cols-2 gap-3"><div class="bg-paper rounded-xl p-4"><div id="learnedCount" class="serif text-3xl">0</div><div class="text-xs text-stone-500 mt-1">Öğrenildi</div></div><div class="bg-paper rounded-xl p-4"><div id="savedCount" class="serif text-3xl">0</div><div class="text-xs text-stone-500 mt-1">Kaydedildi</div></div></div><button id="saveCurrent" class="w-full mt-4 border border-forest/25 rounded-full py-3 text-sm font-semibold hover:bg-paper">☆ Kelimeyi kaydet</button><button id="nextBtn" class="w-full mt-3 bg-forest text-white rounded-full py-3 text-sm font-semibold hover:bg-moss">Sonraki kelime →</button><button id="shuffleBtn" class="w-full mt-3 text-sm text-stone-500 hover:text-forest">↻ Rastgele başka kelime</button></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="archiveView" class="view hidden py-12 md:py-16">
+      <div class="mb-8"><div class="text-[10px] uppercase tracking-[.24em] text-moss font-bold mb-3">02 / Keşfet</div><h2 class="serif text-4xl md:text-5xl">Kelime arşivi</h2><p class="text-stone-500 mt-3 max-w-2xl">Arşivde dolaş, kategorilere göz at veya bildiğin bir kelimenin anlamını ara. Öğrenmek için kartları kullanmayı unutma.</p></div>
+      <div class="bg-white border border-[#e4e0d5] rounded-2xl p-4 md:p-5">
+        <div class="grid md:grid-cols-[1fr_240px] gap-3"><label class="flex items-center gap-3 bg-paper rounded-xl px-4 py-3"><span class="text-2xl text-stone-400">⌕</span><input id="searchInput" class="w-full bg-transparent outline-none text-sm" placeholder="Kelime, anlam veya köken ara…" autocomplete="off"></label><select id="categoryFilter" class="bg-paper rounded-xl px-4 py-3 text-sm"><option value="all">Bütün kategoriler</option></select></div>
+        <div id="letterFilters" class="flex flex-wrap gap-1.5 mt-4"></div>
+      </div>
+      <div class="flex items-center justify-between mt-7 mb-4 text-sm text-stone-500"><span><strong id="resultCount" class="text-forest">282</strong> kelime bulundu</span><span id="archivePageLabel">Tüm maddeler</span></div>
+      <div id="wordGrid" class="grid sm:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+      <div class="text-center mt-8"><button id="loadMore" class="hidden border border-forest/25 rounded-full px-6 py-3 text-sm font-semibold hover:bg-white">Daha fazla göster</button></div>
+      <div id="emptyArchive" class="hidden text-center py-16"><div class="serif text-3xl">Bu aramada kelime bulamadık.</div><p class="text-sm text-stone-500 mt-2">Arama ifadesini veya filtreleri değiştirebilirsin.</p></div>
+    </section>
+
+    <section id="quizView" class="view hidden py-12 md:py-16">
+      <div class="mb-8"><div class="text-[10px] uppercase tracking-[.24em] text-moss font-bold mb-3">03 / Pekiştir</div><h2 class="serif text-4xl md:text-5xl">Kendini sına</h2><p class="text-stone-500 mt-3">Kelimenin anlamını hatırlıyor musun? 10 soruluk mini sınavla kendini dene.</p></div>
+      <div id="quizStart" class="bg-[#e8e3d5] border border-[#d9d2c1] rounded-[2rem] p-8 md:p-12 text-center"><div class="serif text-3xl">Bilgini yoklamaya hazır mısın?</div><p class="text-stone-600 mt-3">Her soruda bir kelime ve dört anlam seçeneği olacak.</p><button id="startQuiz" class="mt-7 bg-forest text-white rounded-full px-7 py-3.5 text-sm font-semibold hover:bg-moss">Sınava başla →</button></div>
+      <div id="quizPanel" class="hidden max-w-3xl mx-auto bg-white border border-[#e4e0d5] rounded-[2rem] p-7 md:p-10"><div class="flex justify-between text-xs text-stone-500"><span id="quizProgress">Soru 1 / 10</span><span id="quizScore">Doğru: 0</span></div><div class="h-1.5 bg-paper rounded-full mt-3 overflow-hidden"><div id="quizBar" class="h-full bg-moss" style="width:10%"></div></div><div class="text-center py-10"><div class="text-[10px] uppercase tracking-[.2em] text-moss font-bold">Bu kelime ne anlama gelir?</div><div id="quizWord" class="serif text-5xl mt-5">Müşahede</div><div id="quizOttoman" class="arabic text-3xl text-stone-400 mt-3">مشاهده</div></div><div id="quizOptions" class="grid sm:grid-cols-2 gap-3"></div><div id="quizFeedback" class="hidden mt-5 rounded-xl p-4 text-sm"></div><div class="flex justify-end mt-6"><button id="quizNext" class="hidden bg-forest text-white rounded-full px-6 py-3 text-sm font-semibold">Sonraki soru →</button></div></div>
+      <div id="quizResult" class="hidden max-w-3xl mx-auto bg-forest text-white rounded-[2rem] p-8 md:p-12 text-center"><div class="text-[10px] uppercase tracking-[.2em] text-[#c8b58e] font-bold">Sınav tamamlandı</div><div id="finalScore" class="serif text-6xl mt-5">8 / 10</div><p id="finalMessage" class="text-white/70 mt-3">Güzel iş!</p><button id="retryQuiz" class="mt-7 bg-[#c8b58e] text-forest rounded-full px-7 py-3.5 text-sm font-semibold">Yeniden dene ↻</button></div>
+    </section>
+
+    <section id="savedView" class="view hidden py-12 md:py-16">
+      <div class="mb-8"><div class="text-[10px] uppercase tracking-[.24em] text-moss font-bold mb-3">04 / Kişisel defter</div><h2 class="serif text-4xl md:text-5xl">Kaydettiklerim</h2><p class="text-stone-500 mt-3">Tekrar bakmak istediğin kelimeler burada birikir.</p></div>
+      <div id="savedGrid" class="grid sm:grid-cols-2 xl:grid-cols-3 gap-4"></div><div id="emptySaved" class="bg-white border border-[#e4e0d5] rounded-2xl text-center py-16"><div class="serif text-3xl">Defterin henüz boş.</div><p class="text-stone-500 text-sm mt-2">Öğrenme kartlarından kelime kaydetmeye başlayabilirsin.</p><button data-view="learn" class="mt-5 bg-forest text-white rounded-full px-6 py-3 text-sm">Kelime öğren</button></div>
+    </section>
+
+    <section class="border-t border-[#e3dfd4] py-12 mt-8" id="about"><div class="grid md:grid-cols-2 gap-8"><div><div class="text-[10px] uppercase tracking-[.24em] text-moss font-bold mb-3">Lügat hakkında</div><h2 class="serif text-3xl">Bir sözlükten fazlası.</h2><p class="text-sm text-stone-600 leading-7 mt-4">Lügat, Osmanlı Türkçesindeki kelimeleri keşfetmek ve öğrenmeyi günlük bir alışkanlığa dönüştürmek için tasarlanan bağımsız bir dijital öğrenme alanıdır. Öğrenme ilerlemen ve kaydettiğin kelimeler bu tarayıcıda saklanır.</p></div><div class="bg-white border border-[#e4e0d5] rounded-2xl p-6"><div class="text-[10px] uppercase tracking-[.2em] text-moss font-bold">Veri ve kaynak ilkesi</div><p class="text-sm text-stone-600 leading-7 mt-3">Bu sürümde 282 maddelik başlangıç koleksiyonu yer alır. Bu koleksiyon, tüm Osmanlı Türkçesi söz varlığını temsil etmez. Genişletme aşamasında her veri kümesinin lisansı, kapsamı ve doğruluğu kontrol edilerek kaynak bilgisi madde bazında saklanacaktır.</p><div class="mt-4 flex flex-col gap-2 text-sm"><a class="underline underline-offset-4" href="https://huggingface.co/datasets/Anadilorg/Anadil_Ottoman_Wordlist" target="_blank" rel="noopener">Anadil Osmanlıca kelime listesi ↗</a><a class="underline underline-offset-4" href="https://kaikki.org/dictionary/Ottoman%20Turkish/" target="_blank" rel="noopener">Kaikki makine okunabilir sözlük ↗</a><a class="underline underline-offset-4" href="https://www.ottomanlexicons.com/" target="_blank" rel="noopener">Ottoman Lexicons tarihî sözlükler ↗</a></div></div></div></section>
+  </main>
+  <footer class="border-t border-[#e3dfd4] py-7"><div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row justify-between gap-2 text-xs text-stone-500"><span>© 2026 Lügat · Osmanlı Türkçesi öğrenme platformu</span><span>Kelime verileri bu sürümde siteyle birlikte gelir; dış sözlük bağlantısı çalışma için gerekli değildir.</span></div></footer>
+
+  <div id="detailModal" class="hidden fixed inset-0 z-50 bg-forest/55 backdrop-blur-sm items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalWord"><div class="bg-paper rounded-[2rem] max-w-xl w-full p-7 md:p-10 relative"><button id="closeModal" class="absolute right-5 top-5 w-9 h-9 rounded-full border border-stone-300 hover:bg-white" aria-label="Kapat">✕</button><div id="modalCategory" class="text-[10px] uppercase tracking-[.2em] text-moss font-bold">Kategori</div><h3 id="modalWord" class="serif text-5xl mt-5">Kelime</h3><div id="modalOttoman" class="arabic text-3xl text-stone-500 mt-3">كلمه</div><button data-speak="modal" class="mt-3 rounded-full border border-forest/25 px-4 py-2 text-sm hover:bg-white">🔊 Dinle</button><p id="modalMeaning" class="serif text-2xl leading-relaxed mt-8">Anlamı</p><p id="modalExample" class="text-stone-500 italic mt-4"></p><div id="modalPron" class="text-xs text-stone-400 mt-2"></div><div class="mt-7 pt-5 border-t border-[#ded9cd] grid grid-cols-2 gap-4 text-sm"><div><div class="text-[10px] uppercase tracking-wider text-stone-400">Köken</div><div id="modalOrigin" class="mt-1 font-semibold">Arapça</div></div><div><div class="text-[10px] uppercase tracking-wider text-stone-400">Tür</div><div id="modalType" class="mt-1 font-semibold">İsim</div></div></div><button id="modalSave" class="mt-7 w-full bg-forest text-white rounded-full py-3 text-sm font-semibold">☆ Kelimeyi kaydet</button></div></div>
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] bg-forest text-white px-5 py-3 rounded-full text-sm shadow-xl opacity-0 pointer-events-none transition-opacity"></div>
+  <script src="script.js"></script>
+</body>
+</html>
